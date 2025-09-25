@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="final.css">
+</head>
+<body>
+    <p  class="title-css">Rock Paper Scissors Game</p>
+
+    <img class="img-css" src="rock-emoji.png" onclick="finalGame('rock');">
+    
+    <!-- <button onclick="finalGame('rock');">Rock</button> -->
+   
+    <img class="img-css" src="paper-emoji.png" onclick="finalGame('paper');">
+    
+    <!-- <button onclick="finalGame('paper');">Paper</button> -->
+    
+    <img class="img-css" src="scissors-emoji.png" onclick="finalGame('scissors')">
+    
+    <!-- <button onclick="finalGame('scissors');">Scissors</button> -->
+    
+    <p class="js-result"></p>
+    <p class="js-score"></p>
+    <button class="reset-css" onclick="scoreRecord();">Reset score</button>
+    <button  class="autoplay" onclick="autoplay();">Auto play</button>
+    <script src="final.js"></script>
+</body>
+</html>
